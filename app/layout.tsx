@@ -15,6 +15,21 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "CRUD NextJs|ReactQuery|Prisma|TypeScript",
   description: "Technologies: Nextjs | ReactQuery | TypeScript | Prisma con PostgreSQL",
+  openGraph: {
+    title: 'CRUD Proyect',
+    description: 'CRUD React Query 🚀',
+    url: 'https://crud-reactquery.vercel.app/',
+    siteName: "Camilo's proyects 🚀",
+    images: [
+      {
+        url: '/logo.png',
+        width: 1200,
+        height: 630,
+      },
+    ],
+    locale: 'es_ES',
+    type: 'website',
+  },
 };
 
 export default function RootLayout({
